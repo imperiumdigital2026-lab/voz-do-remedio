@@ -1,3 +1,4 @@
+import InstalarAppBanner from "./components/InstalarAppBanner";
 import Link from "next/link";
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
       <Link href="/familia" className="mt-auto text-center text-2xl underline">
         🔒 Área da Família
       </Link>
+      <InstalarAppBanner />
     </main>
   );
 }

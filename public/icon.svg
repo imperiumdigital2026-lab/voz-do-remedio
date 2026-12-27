@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#fffbeb"/><text x="256" y="330" font-size="260" text-anchor="middle">💊</text></svg>
+<svg xmlns="http://w3.org" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#15803D"/>
+  <rect x="136" y="196" width="240" height="120" rx="60" transform="rotate(-35 256 256)" fill="#FFFFFF"/>
+  <path d="M256 256 L340 197 A60 60 0 0 1 271 295 Z" fill="#D97706"/>
+  <text x="256" y="435" font-family="sans-serif" font-size="46" font-weight="bold" fill="#FFFFFF" text-anchor="middle">VOZ REMÉDIO</text>
+</svg>
