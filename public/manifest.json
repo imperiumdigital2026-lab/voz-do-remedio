@@ -1,18 +1,13 @@
 {
   "name": "Voz do Remédio",
   "short_name": "Voz Remédio",
-  "description": "Aponte a câmera para o remédio e ouça em voz alta qual é e para que serve.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FEFCE8",
-  "theme_color": "#15803D",
   "orientation": "portrait",
+  "background_color": "#FFFDF7",
+  "theme_color": "#15803D",
   "icons": [
-    {
-      "src": "/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
